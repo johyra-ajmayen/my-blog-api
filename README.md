@@ -1,3 +1,34 @@
+# Blog REST API
+
+A REST API for a blog, built with Django and Django REST Framework. It supports
+users, posts, categories, tags and comments, uses JWT authentication, and includes
+interactive API documentation with Swagger.
+
+## Features
+
+- CRUD endpoints for posts, categories, tags and comments under `/api/`
+- JWT authentication: `/api/token/` and `/api/token/refresh/`
+- Read access for everyone; creating and editing require a signed-in user
+- Swagger documentation at `/swagger/`
+
+## Technologies
+
+Python, Django, Django REST Framework, Simple JWT, drf-yasg, SQLite
+
+## Running locally
+
+```bash
+pip install django djangorestframework djangorestframework-simplejwt drf-yasg
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
+```
+
+Set the `DJANGO_SECRET_KEY` environment variable to a long random value for any
+shared or deployed setup.
+
+## Screenshots
+
 <img width="1920" height="1080" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/223d912d-ab74-4f45-ba67-2e176756f857" />
 <img width="1920" height="1080" alt="Screenshot (9)" src="https://github.com/user-attachments/assets/7a06f0a3-7f41-4fc5-9d55-114472640918" />
 <img width="1920" height="1080" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/7de8fc7b-6530-46bd-b9e3-0edcfce5378f" />
